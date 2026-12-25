@@ -1,0 +1,17 @@
+name: pylabdevs
+description: Lab device base classes - with links to implementations in 12 separate projects
+repo_url: https://github.com/tspspi/pylabdevs
+docs_url:
+license:
+project_focus: to provide some kind of common base structure for different devices
+test_framework:
+communication_types: (varies)
+transport_layers:
+has_procedures:
+has_gui: false
+gui_technology:
+has_unit_support:
+unit_library:
+instrument_categories: Power supplies, Oscilloscopes, Function generators, Pressure gauges, VNAs, SEM, digital I/O
+remarks:
+collected_by:
