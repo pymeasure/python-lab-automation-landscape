@@ -13,5 +13,5 @@ gui_technology:
 has_unit_support: 
 unit_library: 
 instrument_categories: 
-remarks: [LECO](https://github.com/pymeasure/leco-protocol) is still under development, but code is stable.
+remarks: "[LECO](https://github.com/pymeasure/leco-protocol) is still under development, but code is stable."
 collected_by: "@BenediktBurger"
