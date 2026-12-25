@@ -1,17 +1,17 @@
 name: hardware-control
-description: Python framework to control hardware; includes device drivers for supported hardware and QT5-based GUI widgets
-repo_url: https://bitbucket.org/berkeleylab/hardware-control/src/main/
-docs_url: 
+description: Python framework for instrument control programs with a GUI; drivers for power supplies, oscilloscopes, etc., Qt widgets, data logging, plots, alarms, scans and remote access
+repo_url: https://github.com/FSIBT/hardware-control
+docs_url: https://hardware-control.readthedocs.io/
 license: BSD-3-Clause-LBNL
 project_focus: 
-test_framework: 
+test_framework: pytest
 communication_types: 
-transport_layers: 
+transport_layers: VISA, TCP sockets, Modbus TCP
 has_procedures: 
-has_gui: 
-gui_technology: 
-has_unit_support: 
+has_gui: true
+gui_technology: Qt
+has_unit_support: false
 unit_library: 
-instrument_categories: 
-remarks: "rather a new project"
+instrument_categories: power supplies, oscilloscopes, function generators, delay generators, multimeters, temperature monitors, flow controllers, pressure gauges, I/O modules, lasers
+remarks: "publication: https://doi.org/10.21105/joss.02688"
 collected_by: "@dominecf"
