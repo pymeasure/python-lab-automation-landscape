@@ -1,13 +1,16 @@
 ---
-layout: default
+layout: catalog
 title: "Catalog"
-permalink: /catalog/
+permalink: /
+redirect_from:
+  - /catalog/
 ---
 A structured overview over Python lab automation packages.
 
 Presentation improvements are WIP.
 
-<table>
+<div class="catalog-table-container">
+<table class="catalog-table">
 <!-- <colgroup>
 <col width="30%" />
 <col width="70%" />
@@ -107,5 +110,6 @@ Presentation improvements are WIP.
 {% endfor %}
 </tbody>
 </table>
+</div>
 
 Note: The original version of the table lived at https://ethercalc.net/1anmq248ktu6
