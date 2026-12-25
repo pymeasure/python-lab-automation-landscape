@@ -2,7 +2,7 @@
 
 
 
-[![DOI](https://zenodo.org/badge/475571207.svg)](https://zenodo.org/badge/latestdoi/475571207)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6399527.svg)](https://doi.org/10.5281/zenodo.6399527)
 
 
 This page should serve as a catalog of Python packages for laboratory automation, meaning data acquisition and control of hardware instruments during experiments, e.g. in a company or university lab.
